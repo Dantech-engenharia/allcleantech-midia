@@ -1,0 +1,8 @@
+{"tipo":"reel","pasta":"posts/2026-11-30-reel-antes-depois","cenas":[
+ {"arquivo":"entrada/tmp/bandeja-antes-v.jpg","duracao":3.0,"kicker":"Antes","titulo":"Caixa com <em>resíduo grudado</em>"},
+ {"arquivo":"entrada/tmp/bandeja-depois-v.jpg","duracao":3.0,"kicker":"Depois","titulo":"Limpa <em>com vapor</em>"},
+ {"arquivo":"entrada/tmp/ventilador-antes-v.jpg","duracao":3.0,"kicker":"Antes","titulo":"Grade com <em>pó acumulado</em>"},
+ {"arquivo":"entrada/tmp/ventilador-depois-v.jpg","duracao":3.0,"kicker":"Depois","titulo":"Grade <em>limpa a vapor</em>"},
+ {"arquivo":"entrada/tmp/motor-antes-v.jpg","duracao":3.0,"kicker":"Antes","titulo":"Motor com <em>sujeira incrustada</em>"},
+ {"arquivo":"entrada/tmp/motor-vapor.mp4","inicio":1.5,"duracao":3.5,"kicker":"Na prática","titulo":"Vapor <em>direto no motor</em>"}],
+ "cta":{"kicker":"Antes e depois","titulo":"Sua linha também<br><em>pode ficar assim.</em>"}}

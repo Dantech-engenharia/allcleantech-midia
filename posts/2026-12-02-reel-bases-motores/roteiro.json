@@ -1,0 +1,6 @@
+{"tipo":"reel","pasta":"posts/2026-12-02-reel-bases-motores","cenas":[
+ {"arquivo":"entrada/tmp/base-motor1.mov","inicio":3.0,"duracao":3.5,"kicker":"Base de motor","titulo":"Sujeira <em>incrustada</em> na base"},
+ {"arquivo":"entrada/tmp/base-motor2.mov","inicio":12.0,"duracao":3.5,"kicker":"Fixações","titulo":"Vapor <em>nos cantos</em>"},
+ {"arquivo":"entrada/tmp/pe-gabinete.mov","inicio":0.5,"duracao":3.5,"kicker":"Pés e apoios","titulo":"Onde a sujeira <em>se esconde</em>"},
+ {"arquivo":"entrada/tmp/motor-vapor.mp4","inicio":6.0,"duracao":3.5,"kicker":"Motores","titulo":"Calor do vapor <em>na carcaça</em>"}],
+ "cta":{"kicker":"Pontos críticos","titulo":"Vapor nos pontos<br><em>que ninguém vê.</em>"}}
