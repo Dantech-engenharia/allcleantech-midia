@@ -1,0 +1,61 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-07-agua-pelo-cabo",
+ "slides": [
+  {
+   "kicker": "Causa raiz",
+   "titulo": "A água chega ao painel <em>pelo cabo.</em>",
+   "texto": "Na área de lavagem, a porta de entrada nem sempre é a tampa. Muitas vezes é o caminho do cabo."
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Capilaridade: <em>a água sobe</em>",
+   "texto": "A água pode correr por dentro do cabo, entre os fios e a isolação, e chegar ao equipamento, mesmo que ele esteja acima da área molhada.",
+   "fonte": "Fontes: DSMT; Keyence; Leviton"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Prensa-cabo <em>do tamanho certo</em>",
+   "texto": "O prensa-cabo só veda se o diâmetro do cabo estiver dentro da faixa dele. Grande demais para o cabo, a vedação e o grau IP ficam comprometidos.",
+   "fonte": "Fontes: EngineerFix; Hi-Hyperlite; VIOX Electric"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Aperto: <em>nem de menos, nem demais</em>",
+   "texto": "Aperto de menos deixa a água entrar. Aperto demais deforma a borracha de vedação. Os dois são falhas comuns.",
+   "fonte": "Fontes: Jacob GmbH; EngineerFix; Hi-Hyperlite; VIOX"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "A curva que <em>tira a água</em>",
+   "texto": "Uma curva para baixo no cabo antes da entrada (pingadeira) faz a água pingar fora, em vez de correr até o conector ou o painel.",
+   "fonte": "Fontes: Firgelli; SEN News; Aranet"
+  },
+  {
+   "kicker": "Boas práticas",
+   "titulo": "O que <em>conferir</em>",
+   "fonte": "Fontes: EngineerFix; Jacob GmbH; Firgelli; SEN News",
+   "lista": [
+    [
+     "seguro",
+     "Faixa do prensa-cabo",
+     "Compatível com o cabo"
+    ],
+    [
+     "tempo",
+     "Aperto correto",
+     "Conforme o fabricante"
+    ],
+    [
+     "agua",
+     "Pingadeira",
+     "Curva antes de cada entrada"
+    ]
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "Causa raiz",
+  "titulo": "Menos água na limpeza,<br><em>menos água no cabo.</em>"
+ }
+}

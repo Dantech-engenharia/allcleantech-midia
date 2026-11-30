@@ -1,0 +1,44 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-30-ods-6-industria",
+ "slides": [
+  {
+   "kicker": "Água e ETE",
+   "titulo": "ODS 6: <em>a meta de água até 2030.</em>",
+   "texto": "O Objetivo de Desenvolvimento Sustentável 6 da ONU fala direto com a indústria."
+  },
+  {
+   "kicker": "Meta 6.3",
+   "titulo": "Efluente <em>tratado</em>",
+   "texto": "Até 2030, reduzir pela metade a proporção de efluentes não tratados e aumentar muito a reciclagem e o reúso seguro.",
+   "fonte": "Fontes: IPEA; UNRIC (ONU); UFMG; ANA"
+  },
+  {
+   "kicker": "Meta 6.4",
+   "titulo": "Eficiência <em>em todos os setores</em>",
+   "texto": "Até 2030, aumentar substancialmente a eficiência do uso da água em todos os setores.",
+   "fonte": "Fontes: IPEA; UNRIC (ONU); UFMG; ANA"
+  },
+  {
+   "kicker": "Indicador 6.3.1",
+   "titulo": "A indústria <em>entra na conta</em>",
+   "texto": "Mede a parcela de efluentes domésticos e também industriais tratados com segurança.",
+   "fonte": "Fontes: UN-Water; PNUMA (UNEP); ANA"
+  },
+  {
+   "kicker": "Indicador 6.4.1",
+   "titulo": "Valor <em>por metro cúbico</em>",
+   "texto": "Mede quanto valor econômico se gera por metro cúbico de água usado, inclusive na indústria.",
+   "fonte": "Fontes: UN-Water; Banco Mundial; FAO"
+  },
+  {
+   "kicker": "Na sua planta",
+   "titulo": "Menos água <em>por produto</em>",
+   "texto": "Gerar o mesmo com menos água é exatamente o que o indicador mede. A higienização é um dos pontos para começar."
+  }
+ ],
+ "cta": {
+  "kicker": "Água e ETE",
+  "titulo": "Limpeza a vapor<br><em>com o mínimo de água.</em>"
+ }
+}

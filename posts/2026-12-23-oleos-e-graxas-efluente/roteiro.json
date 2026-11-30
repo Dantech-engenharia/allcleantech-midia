@@ -1,0 +1,49 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-23-oleos-e-graxas-efluente",
+ "slides": [
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Gordura no ralo <em>vira problema na ETE.</em>",
+   "texto": "Óleos e graxas têm limite próprio no lançamento de efluentes."
+  },
+  {
+   "kicker": "CONAMA 430/2011",
+   "titulo": "Os <em>limites</em>",
+   "fonte": "Fontes: Resolução CONAMA 430/2011; Embrapa (2024); Revista UEMG",
+   "lista": [
+    [
+     "ete",
+     "Óleos vegetais e gorduras animais",
+     "Até 50 mg/L"
+    ],
+    [
+     "ete",
+     "Óleos minerais",
+     "Até 20 mg/L"
+    ]
+   ]
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Entope <em>a rede</em>",
+   "texto": "Gordura no efluente entope tubulações e redes. É para isso que existe a caixa de gordura.",
+   "fonte": "Fontes: Embrapa (2024); UFU; SAMAE Caxias"
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Atrapalha <em>o tratamento</em>",
+   "texto": "Óleos e graxas prejudicam o tratamento biológico da ETE. Um dos efeitos é a formação de espuma.",
+   "fonte": "Fontes: Embrapa (2024); UFMG; UFRGS"
+  },
+  {
+   "kicker": "Na sua planta",
+   "titulo": "Gordura <em>fora do ralo</em>",
+   "texto": "Na limpeza de linhas com gordura, o que vai para o ralo vira carga na caixa de gordura e na ETE. Menos água arrastando resíduo, menos carga."
+  }
+ ],
+ "cta": {
+  "kicker": "Água e ETE",
+  "titulo": "Limpeza a vapor<br><em>com o mínimo de água.</em>"
+ }
+}

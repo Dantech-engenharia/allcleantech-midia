@@ -1,0 +1,54 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-11-por-que-tirar-a-agua",
+ "slides": [
+  {
+   "kicker": "Produto em ação",
+   "titulo": "Por que tirar a água <em>da limpeza da esteira.</em>",
+   "texto": "Três motivos que já mostramos aqui, num lugar só."
+  },
+  {
+   "kicker": "Produto em ação",
+   "titulo": "1. A elétrica <em>agradece</em>",
+   "texto": "A umidade oxida conexões, aumenta a resistência e gera calor, podendo levar a arco e incêndio.",
+   "fonte": "Fontes: Technical Safety BC; Schneider Electric; O Setor Elétrico; NAFE"
+  },
+  {
+   "kicker": "Produto em ação",
+   "titulo": "2. A lavagem <em>molha o que não devia</em>",
+   "texto": "Em áreas de lavagem, a entrada de líquido é causa frequente de falhas elétricas.",
+   "fonte": "Fontes: Wesco/ABB; CHINT; Parker"
+  },
+  {
+   "kicker": "Produto em ação",
+   "titulo": "3. A ETE <em>também</em>",
+   "texto": "A água de limpeza carrega resíduos de produto e detergentes e é descartada para tratamento. Cada litro a mais na lavagem é um litro a mais para a ETE.",
+   "fonte": "Fontes: Comissão Europeia (JRC); Lazari (UTFPR, 2023); MarketScale"
+  },
+  {
+   "kicker": "Produto em ação",
+   "titulo": "O que o vapor <em>muda</em>",
+   "lista": [
+    [
+     "vapor",
+     "Calor na superfície",
+     "Com pouca água líquida"
+    ],
+    [
+     "agua",
+     "Menos água no piso",
+     "E em volta da elétrica"
+    ],
+    [
+     "ete",
+     "Menos efluente",
+     "Para captar, tratar e lançar"
+    ]
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "Produto em ação",
+  "titulo": "Limpeza a vapor<br><em>com o mínimo de água.</em>"
+ }
+}

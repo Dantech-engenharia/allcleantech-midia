@@ -1,0 +1,80 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-17-pops-rdc-275",
+ "slides": [
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Higienização <em>é o POP nº 1.</em>",
+   "texto": "A RDC Anvisa 275/2002 lista oito Procedimentos Operacionais Padronizados. O primeiro é a limpeza."
+  },
+  {
+   "kicker": "RDC 275/2002",
+   "titulo": "Oito <em>POPs</em>",
+   "fonte": "Fontes: RDC Anvisa 275/2002; UFRJ; UFS",
+   "lista": [
+    [
+     "vapor",
+     "Higienização",
+     "Instalações, equipamentos, móveis e utensílios"
+    ],
+    [
+     "agua",
+     "Água",
+     "Controle da potabilidade"
+    ],
+    [
+     "equipe",
+     "Manipuladores",
+     "Higiene e saúde"
+    ],
+    [
+     "ete",
+     "Resíduos",
+     "Manejo"
+    ]
+   ]
+  },
+  {
+   "kicker": "RDC 275/2002",
+   "titulo": "E mais <em>quatro</em>",
+   "fonte": "Fontes: RDC Anvisa 275/2002; UFRJ; UFS",
+   "lista": [
+    [
+     "tempo",
+     "Manutenção",
+     "Preventiva e calibração"
+    ],
+    [
+     "seguro",
+     "Pragas",
+     "Controle integrado de vetores"
+    ],
+    [
+     "equipe",
+     "Matérias-primas",
+     "Seleção de ingredientes e embalagens"
+    ],
+    [
+     "ete",
+     "Recolhimento",
+     "Programa de recall"
+    ]
+   ]
+  },
+  {
+   "kicker": "RDC 275/2002",
+   "titulo": "Assinado <em>e monitorado</em>",
+   "texto": "Os POPs precisam ser aprovados, datados e assinados pelo responsável técnico, e sua aplicação precisa ser monitorada.",
+   "fonte": "Fontes: RDC 275/2002, itens 4.1.2 e 5.1; CEVS/RS; Univates"
+  },
+  {
+   "kicker": "Boas práticas",
+   "titulo": "Procedimento que <em>se repete</em>",
+   "texto": "POP só funciona se a limpeza sai igual em todo turno. Quanto menos depende da mão de cada pessoa, mais fácil cumprir e comprovar."
+  }
+ ],
+ "cta": {
+  "kicker": "Segurança de alimentos",
+  "titulo": "Limpeza que se repete<br><em>é limpeza que se comprova.</em>"
+ }
+}

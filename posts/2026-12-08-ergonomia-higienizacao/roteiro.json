@@ -1,0 +1,60 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-08-ergonomia-higienizacao",
+ "slides": [
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Limpar a esteira <em>cansa o corpo.</em>",
+   "texto": "Higienização manual é trabalho pesado. E a NR-17 trata disso."
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Quem limpa <em>sente</em>",
+   "texto": "Trabalhadores de limpeza correm risco de LER/DORT em costas, pescoço, ombros, cotovelos e mãos, por postura forçada, força e repetição.",
+   "fonte": "Fontes: EU-OSHA; HSE (Reino Unido); Revista Cogitare Enfermagem (SciELO)"
+  },
+  {
+   "kicker": "NR-17",
+   "titulo": "Avaliar <em>antes</em>",
+   "texto": "A NR-17 exige uma avaliação ergonômica preliminar das situações de trabalho e uma Análise Ergonômica do Trabalho (AET) quando for preciso aprofundar.",
+   "fonte": "Fontes: NR-17 (Portaria MTP 423/2021) em Normas Legais e gov.br/MTE; SciELO"
+  },
+  {
+   "kicker": "NR-17",
+   "titulo": "Repetição pede <em>medidas</em>",
+   "texto": "Em tarefa repetitiva, a norma manda adotar duas ou mais medidas de prevenção, como pausas e alternância de tarefas.",
+   "fonte": "Fontes: NR-17 em Normas Legais e gov.br/MTE; SciELO"
+  },
+  {
+   "kicker": "NR-17",
+   "titulo": "Tronco <em>não é alavanca</em>",
+   "texto": "No manuseio de cargas, a NR-17 veda exigir flexões, extensões e rotações excessivas do tronco.",
+   "fonte": "Fontes: NR-17 em Normas Legais e gov.br/MTE; SciELO"
+  },
+  {
+   "kicker": "Na sua planta",
+   "titulo": "Menos esforço <em>na higienização</em>",
+   "lista": [
+    [
+     "equipe",
+     "Menos gente curvada",
+     "Sobre e sob a esteira"
+    ],
+    [
+     "tempo",
+     "Menos repetição",
+     "Em cada turno"
+    ],
+    [
+     "vapor",
+     "Limpeza automática",
+     "O sistema faz a parte pesada"
+    ]
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "Automação e mão de obra",
+  "titulo": "Automatize a limpeza.<br><em>Poupe a equipe.</em>"
+ }
+}

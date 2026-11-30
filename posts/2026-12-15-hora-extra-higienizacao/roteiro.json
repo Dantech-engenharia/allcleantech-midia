@@ -1,0 +1,45 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-15-hora-extra-higienizacao",
+ "slides": [
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Amanhã começam as 42h. <em>E a hora extra?</em>",
+   "texto": "A limpeza que não cabe na jornada vira hora extra. As regras não mudaram."
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "No mínimo <em>50% a mais</em>",
+   "texto": "A Constituição garante que a hora extra seja paga com pelo menos 50% a mais que a hora normal.",
+   "fonte": "Fontes: CF, art. 7º, XVI (Conteúdo Jurídico); CLT, art. 59 (Aurum); Politize!; Âmbito Jurídico"
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "No máximo <em>2 por dia</em>",
+   "texto": "A CLT limita a hora extra a duas por dia, por acordo individual, convenção ou acordo coletivo.",
+   "fonte": "Fontes: CLT, art. 59 (Aurum); Politize!; Âmbito Jurídico"
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Passou do limite? <em>Paga igual</em>",
+   "texto": "Todas as horas trabalhadas são devidas (Súmula 376 do TST), e o excesso habitual expõe a empresa a autuação.",
+   "fonte": "Fontes: Súmula 376 TST (Teses e Súmulas; Jus.com.br); Âmbito Jurídico"
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Domingo e feriado <em>em dobro</em>",
+   "texto": "Trabalho em domingo ou feriado sem folga compensatória é pago em dobro (Lei 605/49 e Súmula 146 do TST).",
+   "fonte": "Fontes: FlashApp; Diário do Pará; Âmbito Jurídico"
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "A partir de <em>16/12</em>",
+   "texto": "A jornada máxima cai de 44h para 42h semanais, com duas folgas por semana e sem redução de salário.",
+   "fonte": "Fontes: Migalhas; Central do Varejo; Correio da Manhã"
+  }
+ ],
+ "cta": {
+  "kicker": "Automação e mão de obra",
+  "titulo": "Automatize a limpeza.<br><em>Adapte sua escala.</em>"
+ }
+}

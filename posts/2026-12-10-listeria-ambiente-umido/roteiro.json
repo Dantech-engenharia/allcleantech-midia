@@ -1,0 +1,61 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-10-listeria-ambiente-umido",
+ "slides": [
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "<em>Listeria</em> gosta do frio e do úmido.",
+   "texto": "Por que a Listeria monocytogenes preocupa quem fabrica alimentos refrigerados."
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Cresce <em>na geladeira</em>",
+   "texto": "Diferente da maioria das bactérias, a Listeria monocytogenes cresce em temperatura de refrigeração.",
+   "fonte": "Fontes: OMS; FDA; Governo de Manitoba; FDA (guia RTE)"
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Mora <em>no ralo</em>",
+   "texto": "Na fábrica, ela se aloja em ralos, pisos e áreas úmidas. O ralo de piso é o ponto mais comum.",
+   "fonte": "Fontes: Governo de Manitoba; USDA-FSIS; FSANZ; FDA"
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Instalada, <em>persiste</em>",
+   "texto": "Depois que se estabelece no ambiente da fábrica, ela persiste e pode recontaminar o produto.",
+   "fonte": "Fontes: FDA (guia RTE); USDA-FSIS; NSW Food Authority"
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Por que <em>é grave</em>",
+   "texto": "A listeriose invasiva tem mortalidade de 20% a 30%. Os grupos de maior risco são gestantes, recém-nascidos, idosos e imunossuprimidos.",
+   "fonte": "Fontes: OMS; FDA; FSANZ; Governo de Manitoba"
+  },
+  {
+   "kicker": "Boas práticas",
+   "titulo": "Menos <em>água parada</em>",
+   "fonte": "Fontes: USDA-FSIS; FDA (guia RTE); Governo de Manitoba",
+   "lista": [
+    [
+     "agua",
+     "Sem poças",
+     "Piso e ralos secos"
+    ],
+    [
+     "seguro",
+     "Ralos no plano",
+     "Limpeza e monitoramento"
+    ],
+    [
+     "vapor",
+     "Limpeza com pouca água",
+     "Menos umidade no ambiente"
+    ]
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "Segurança de alimentos",
+  "titulo": "Menos água na limpeza,<br><em>menos umidade na planta.</em>"
+ }
+}

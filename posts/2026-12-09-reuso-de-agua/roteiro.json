@@ -1,0 +1,44 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-09-reuso-de-agua",
+ "slides": [
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Reúso de água: <em>o que a norma diz.</em>",
+   "texto": "Antes de reaproveitar água na fábrica, vale conhecer as regras."
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "A base <em>federal</em>",
+   "texto": "A Resolução CNRH 54/2005 estabelece modalidades, diretrizes e critérios gerais para o reúso direto não potável de água.",
+   "fonte": "Fontes: CNRH 54/2005 (Normas Brasil); Interáguas/MCidades; Embrapa"
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Reúso <em>direto</em>",
+   "texto": "É o uso planejado de água de reúso levada ao local de uso, sem passar antes por rio ou aquífero.",
+   "fonte": "Fontes: CNRH 54/2005, art. 2º; Interáguas/MCidades; CRH-SP Deliberação 266/2022"
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Cinco <em>modalidades</em>",
+   "texto": "Urbana, agrícola e florestal, ambiental, aquicultura e industrial, que cobre processos, atividades e operações industriais.",
+   "fonte": "Fontes: CNRH 54/2005, art. 3º; InfoEscola; Embrapa"
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Na indústria de alimentos, <em>com regra</em>",
+   "texto": "Água recirculada só pode ser reutilizada se for tratada, sem risco à saúde, e distribuída em sistema separado e identificado.",
+   "fonte": "Fontes: Portaria SVS/MS 326/1997; Portaria MAPA 368/1997; Univates"
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Antes de reusar, <em>use menos</em>",
+   "texto": "O caminho mais simples para a ETE é não gerar o efluente: reduzir a água usada na limpeza."
+  }
+ ],
+ "cta": {
+  "kicker": "Água e ETE",
+  "titulo": "Limpeza a vapor<br><em>com o mínimo de água.</em>"
+ }
+}

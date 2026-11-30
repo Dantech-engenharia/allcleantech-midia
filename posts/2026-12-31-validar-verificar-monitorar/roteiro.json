@@ -1,0 +1,39 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-31-validar-verificar-monitorar",
+ "slides": [
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Validar, verificar, monitorar: <em>não é a mesma coisa.</em>",
+   "texto": "Três palavras do Codex Alimentarius aplicadas à limpeza."
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Validar: <em>funciona?</em>",
+   "texto": "Obter evidência, antes de implantar, de que a medida de controle é capaz de controlar o perigo.",
+   "fonte": "Fontes: Codex CAC/GL 69-2008; FAO; BSI; Hydrite"
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Monitorar: <em>está sob controle agora?</em>",
+   "texto": "Observar ou medir, de forma planejada e contínua, se a medida está sob controle durante a operação.",
+   "fonte": "Fontes: Codex CAC/GL 69-2008; Hydrite; BSI; Food Safety Magazine"
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Verificar: <em>funcionou como planejado?</em>",
+   "texto": "Usar métodos, testes e avaliações, além do monitoramento, para confirmar que a medida funciona. É uma atividade contínua.",
+   "fonte": "Fontes: Codex CAC/GL 69-2008; Hydrite; BSI; FAO"
+  },
+  {
+   "kicker": "Na limpeza",
+   "titulo": "O procedimento <em>todo</em>",
+   "texto": "Valida-se o procedimento de limpeza e desinfecção com testes microbiológicos e depois se verifica com testes de rotina.",
+   "fonte": "Fontes: Codex CAC/GL 69-2008 (Exemplo 3); Hydrite; Food Safety Magazine; OMAFRA (Ontário)"
+  }
+ ],
+ "cta": {
+  "kicker": "Segurança de alimentos",
+  "titulo": "Feliz 2027.<br><em>Limpeza que se comprova.</em>"
+ }
+}

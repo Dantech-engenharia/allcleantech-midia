@@ -1,0 +1,44 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-16-agua-no-brasil-distribuicao",
+ "slides": [
+  {
+   "kicker": "Água e ETE",
+   "titulo": "O Brasil tem muita água. <em>No lugar errado.</em>",
+   "texto": "Por que água abundante no mapa não significa água sobrando na sua fábrica."
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Cerca de <em>12%</em>",
+   "texto": "O Brasil tem cerca de 12% da água doce disponível no planeta.",
+   "fonte": "Fontes: Agência Senado; JB (citando a ANA); Ministério da Integração (MIDR)"
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Cerca de 80% <em>na Amazônia</em>",
+   "texto": "Cerca de 80% da disponibilidade hídrica do país fica na Região Hidrográfica Amazônica.",
+   "fonte": "Fontes: JB (citando a ANA); UFJF (Conjuntura ANA); Jovem Pan (citando a ANA)"
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Onde mora <em>pouca gente</em>",
+   "texto": "Na região onde está a maior parte da água vive menos de 10% da população brasileira.",
+   "fonte": "Fontes: UFJF (Conjuntura ANA); Jovem Pan; Prepara Enem"
+  },
+  {
+   "kicker": "Água e ETE",
+   "titulo": "Sudeste e Nordeste: <em>menos de 10%</em>",
+   "texto": "As regiões onde está a maior parte da população somam menos de 10% da água disponível.",
+   "fonte": "Fontes: Brasil 61 (SNIS); Prepara Enem; Jovem Pan"
+  },
+  {
+   "kicker": "Na sua planta",
+   "titulo": "Água que se poupa <em>na limpeza</em>",
+   "texto": "Para a fábrica, a conta é local: a água da sua bacia. Reduzir o consumo na higienização é uma das alavancas mais diretas."
+  }
+ ],
+ "cta": {
+  "kicker": "Água e ETE",
+  "titulo": "Limpeza a vapor<br><em>com o mínimo de água.</em>"
+ }
+}

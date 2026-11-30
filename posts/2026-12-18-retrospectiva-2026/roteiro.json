@@ -1,0 +1,40 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-18-retrospectiva-2026",
+ "slides": [
+  {
+   "kicker": "Produto em ação",
+   "titulo": "2026 no @allcleantech: <em>o que falamos.</em>",
+   "texto": "Os cinco assuntos que guiaram nossos posts desde outubro."
+  },
+  {
+   "kicker": "Segunda",
+   "titulo": "Causa <em>raiz</em>",
+   "texto": "Umidade, oxidação e falhas elétricas: rolamentos, motores, painéis, cabos e o inox que também corrói."
+  },
+  {
+   "kicker": "Terça",
+   "titulo": "Automação e <em>mão de obra</em>",
+   "texto": "Fim da escala 6x1, jornada de 42h, NR-12, adicional noturno e ergonomia na higienização."
+  },
+  {
+   "kicker": "Quarta",
+   "titulo": "Água <em>e ETE</em>",
+   "texto": "Efluente da lavagem, cobrança pelo uso da água, DBO e DQO, reúso e relatório GRI 303."
+  },
+  {
+   "kicker": "Quinta",
+   "titulo": "Segurança <em>de alimentos</em>",
+   "texto": "Biofilme, ATP, alérgenos, POPs, Listeria e condensação no teto."
+  },
+  {
+   "kicker": "Sexta",
+   "titulo": "Produto <em>em ação</em>",
+   "texto": "Vapor seco, calor latente e o sistema de limpeza automática de esteiras."
+  }
+ ],
+ "cta": {
+  "kicker": "Produto em ação",
+  "titulo": "Em 2027, mais limpeza<br><em>com menos água.</em>"
+ }
+}

@@ -1,0 +1,17 @@
+O megôhmetro avisa antes do motor queimar.
+
+Umidade derruba a resistência de isolamento. Medir e acompanhar é manutenção preditiva:
+
+💧 Umidade e sujeira na isolação criam caminho para corrente de fuga e derrubam a resistência de isolamento.
+📈 Uma leitura isolada diz pouco. Registrar e acompanhar a tendência é o que mostra a falha chegando.
+🌡️ A resistência cai mais ou menos pela metade a cada 10 °C a mais: compare medições na mesma temperatura de referência.
+⏱️ Índice de polarização = leitura de 10 min ÷ leitura de 1 min. Entre 1 e 2 é questionável; o esperado é 2 ou mais.
+🛑 Motor parado ou estocado: megôhmetro antes de ligar. Leitura baixa, secar o enrolamento primeiro. Vale para a volta da parada de fim de ano.
+
+O valor mínimo aceitável é o do fabricante ou da norma que a sua planta segue.
+
+Quer menos água em volta dos seus motores? Chama a gente no direct ou no link da bio.
+
+📚 Fontes: Megger, Fluke, Tractian, Baldor/ABB, Nidec/US Motors, ReliabilityWeb e EC&M.
+
+#AllCleantech #LimpezaAVapor #IndústriaDeAlimentos #Automação #ManutençãoIndustrial #Sustentabilidade #Megôhmetro #ManutençãoPreditiva #MotoresElétricos #Isolamento

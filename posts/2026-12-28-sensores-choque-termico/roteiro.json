@@ -1,0 +1,54 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-28-sensores-choque-termico",
+ "slides": [
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Sensor quente, <em>água fria:</em> problema.",
+   "texto": "Por que sensores comuns falham nas áreas de lavagem."
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Choque <em>térmico</em>",
+   "texto": "Sensor quente atingido pela água fria da lavagem é causa reconhecida de entrada de água em sensores comuns.",
+   "fonte": "Fontes: Food Manufacture; Turck; Motion Control Tips"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Condensa <em>por dentro</em>",
+   "texto": "O ciclo quente e frio gera condensação dentro do sensor, onde há bolsões de ar.",
+   "fonte": "Fontes: Motion Control Tips; Control Design (Banner); Keyence"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Químicos <em>também atacam</em>",
+   "texto": "Os produtos de limpeza infiltram no sensor ou atacam a carcaça e os materiais.",
+   "fonte": "Fontes: Food Manufacture; Motion Control Tips; Dynapar"
+  },
+  {
+   "kicker": "Boas práticas",
+   "titulo": "O que <em>conferir</em>",
+   "lista": [
+    [
+     "seguro",
+     "Sensor certo",
+     "Especificado para lavagem"
+    ],
+    [
+     "tempo",
+     "Ciclo térmico",
+     "Água fria em sensor quente"
+    ],
+    [
+     "vapor",
+     "Menos água",
+     "Na limpeza em volta"
+    ]
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "Causa raiz",
+  "titulo": "Menos água na limpeza,<br><em>menos sensor trocado.</em>"
+ }
+}

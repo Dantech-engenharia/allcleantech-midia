@@ -1,0 +1,18 @@
+Sensor quente, água fria: problema.
+
+Por que sensores comuns falham nas áreas de lavagem:
+
+🌡️ Choque térmico: sensor quente atingido pela água fria da lavagem é causa reconhecida de entrada de água em sensores comuns.
+💧 O ciclo quente e frio gera condensação dentro do sensor, onde há bolsões de ar.
+🧪 Os produtos de limpeza infiltram no sensor ou atacam a carcaça e os materiais.
+
+O que conferir:
+✅ Sensor especificado para áreas de lavagem
+✅ Atenção ao ciclo térmico: água fria em sensor quente
+✅ Menos água na limpeza em volta
+
+Quer tirar a água da limpeza das suas esteiras? Chama a gente no direct ou no link da bio.
+
+📚 Fontes: Food Manufacture, Turck, Motion Control Tips, Control Design (Banner), Keyence e Dynapar.
+
+#AllCleantech #LimpezaAVapor #IndústriaDeAlimentos #Automação #ManutençãoIndustrial #Sustentabilidade #Sensores #Automação #ÁreaDeLavagem #ManutençãoPreventiva

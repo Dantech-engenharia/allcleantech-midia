@@ -1,0 +1,54 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-22-densidade-robos",
+ "slides": [
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Robôs na indústria: <em>onde o Brasil está.</em>",
+   "texto": "Os números do IFR World Robotics 2026, com dados de 2025."
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Média mundial: <em>152</em>",
+   "texto": "Recorde: 152 robôs industriais por 10 mil trabalhadores da indústria de transformação.",
+   "fonte": "Fontes: DC Velocity; Australian Manufacturing; MarketScale; Robotics 24/7 (dados IFR)"
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Quem <em>lidera</em>",
+   "fonte": "Fontes: DC Velocity; Australian Manufacturing; MarketScale; Robotics 24/7 (dados IFR)",
+   "lista": [
+    [
+     "equipe",
+     "Coreia do Sul",
+     "1.066 por 10 mil"
+    ],
+    [
+     "equipe",
+     "Estados Unidos",
+     "323 por 10 mil"
+    ],
+    [
+     "equipe",
+     "México",
+     "64 por 10 mil"
+    ]
+   ]
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Brasil: <em>+38% em 2025</em>",
+   "texto": "O Brasil instalou quase 4.300 robôs industriais em 2025. Cerca de metade foi para o setor automotivo.",
+   "fonte": "Fontes: IFR; TI Inside; Inside Deep Tech; MarketScale"
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Automação <em>começa pequena</em>",
+   "texto": "Nem toda automação é robô. Tarefas repetitivas, como a limpeza de esteiras, são um bom primeiro passo."
+  }
+ ],
+ "cta": {
+  "kicker": "Automação e mão de obra",
+  "titulo": "Automatize a limpeza.<br><em>Libere a equipe.</em>"
+ }
+}

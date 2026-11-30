@@ -1,0 +1,61 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-21-corrosao-galvanica",
+ "slides": [
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Inox com parafuso comum: <em>um deles vai corroer.</em>",
+   "texto": "Corrosão galvânica: quando metais diferentes se encontram na presença de água."
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Três <em>condições</em>",
+   "texto": "Metais diferentes, contato elétrico entre eles e um eletrólito, como a água, fazendo a ponte. Tirando uma, a corrosão para.",
+   "fonte": "Fontes: ASSDA; NIH (boletim técnico); Fraunhofer IFAM; NPL"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Não precisa <em>estar submerso</em>",
+   "texto": "Uma película fina de umidade ou condensação molhando a junta já basta. Área com lavagem frequente é cenário clássico.",
+   "fonte": "Fontes: NPL; Canadian Conservation Institute; Total Materia"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Quem perde <em>é o menos nobre</em>",
+   "texto": "O metal menos nobre corrói. O mais nobre, como o inox, fica protegido e acelera o ataque ao outro.",
+   "fonte": "Fontes: NIH; Fraunhofer IFAM; NPL"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Peça pequena, <em>ataque concentrado</em>",
+   "texto": "Parafuso de alumínio, zincado ou de aço carbono em chapa inox: a corrosão se concentra na peça pequena.",
+   "fonte": "Fontes: ASSDA; Atlas Steels; Anzor Fasteners; NIH"
+  },
+  {
+   "kicker": "Boas práticas",
+   "titulo": "Como <em>evitar</em>",
+   "fonte": "Fontes: ASSDA; NPL; NIH; Atlas Steels",
+   "lista": [
+    [
+     "seguro",
+     "Isolar",
+     "Arruelas, buchas ou juntas não condutoras"
+    ],
+    [
+     "tempo",
+     "Especificar",
+     "Materiais compatíveis"
+    ],
+    [
+     "agua",
+     "Secar",
+     "Menos água nas juntas"
+    ]
+   ]
+  }
+ ],
+ "cta": {
+  "kicker": "Causa raiz",
+  "titulo": "Menos água na limpeza,<br><em>menos eletrólito na junta.</em>"
+ }
+}

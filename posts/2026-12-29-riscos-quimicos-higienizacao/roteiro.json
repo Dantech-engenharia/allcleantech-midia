@@ -1,0 +1,45 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-29-riscos-quimicos-higienizacao",
+ "slides": [
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "Produto de limpeza <em>também é risco.</em>",
+   "texto": "O que a empresa deve garantir a quem faz a higienização com químicos."
+  },
+  {
+   "kicker": "Automação e mão de obra",
+   "titulo": "FISPQ agora <em>é FDS</em>",
+   "texto": "A antiga FISPQ agora se chama FDS (Ficha com Dados de Segurança). Pela ABNT NBR 14725:2023, é obrigatória desde 4/7/2025.",
+   "fonte": "Fontes: CBIC; UL; ChemLinked"
+  },
+  {
+   "kicker": "NR-26",
+   "titulo": "Classificar <em>e rotular</em>",
+   "texto": "A NR-26 exige que os produtos químicos sejam classificados pelos critérios do GHS e que os perigosos tenham rotulagem preventiva.",
+   "fonte": "Fontes: NR-26 (gov.br/MTE); Guia Trabalhista; Sienge"
+  },
+  {
+   "kicker": "NR-26",
+   "titulo": "Acesso <em>e treinamento</em>",
+   "texto": "Os trabalhadores devem ter acesso à FDS e ser treinados para entender rótulo e ficha, perigos, uso seguro e emergências.",
+   "fonte": "Fontes: NR-26 (gov.br/MTE); Guia Trabalhista; Sienge"
+  },
+  {
+   "kicker": "NR-6",
+   "titulo": "EPI <em>certo</em>",
+   "texto": "A empresa fornece EPI de graça, adequado ao risco e com CA, exige o uso, treina e substitui quando danificado.",
+   "fonte": "Fontes: NR-6 (gov.br/MTE); Contábeis; Pontotel"
+  },
+  {
+   "kicker": "Na sua planta",
+   "titulo": "Saneante <em>da Anvisa</em>",
+   "texto": "Saneantes registrados na Anvisa seguem o rótulo da Anvisa e são dispensados da rotulagem da NR-26. A FDS continua obrigatória.",
+   "fonte": "Fontes: Portaria MTE 704/2015; NR-26 (gov.br/MTE); Sienge"
+  }
+ ],
+ "cta": {
+  "kicker": "Automação e mão de obra",
+  "titulo": "Menos química na mão<br><em>de quem limpa.</em>"
+ }
+}

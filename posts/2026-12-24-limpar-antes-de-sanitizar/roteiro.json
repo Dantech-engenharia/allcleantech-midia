@@ -1,0 +1,55 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-24-limpar-antes-de-sanitizar",
+ "slides": [
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Sanitizante não faz milagre <em>em superfície suja.</em>",
+   "texto": "A ordem da higienização muda o resultado."
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Sujeira <em>desarma</em> o sanitizante",
+   "texto": "Matéria orgânica e sujidade consomem ou inativam o sanitizante.",
+   "fonte": "Fontes: UF/IFAS; UNH Extension; Purdue Extension; Univ. de Minnesota"
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "Não se sanitiza <em>o que está sujo</em>",
+   "texto": "Uma superfície suja não pode ser sanitizada. Primeiro limpa e enxágua, depois sanitiza.",
+   "fonte": "Fontes: UF/IFAS; Cornell (Produce Safety Alliance); UNH Extension"
+  },
+  {
+   "kicker": "Segurança de alimentos",
+   "titulo": "A <em>sequência</em>",
+   "fonte": "Fontes: UF/IFAS; Cornell PSA; UNH Extension; Univ. de Minnesota",
+   "lista": [
+    [
+     "vapor",
+     "1. Remover",
+     "A sujeira grossa"
+    ],
+    [
+     "agua",
+     "2. Lavar e enxaguar",
+     "Detergente e água limpa"
+    ],
+    [
+     "seguro",
+     "3. Sanitizar",
+     "Concentração e tempo do rótulo"
+    ]
+   ]
+  },
+  {
+   "kicker": "Boas práticas",
+   "titulo": "Respeite <em>o rótulo</em>",
+   "texto": "Concentração e tempo de contato do sanitizante seguem o fabricante. Superfície bem limpa é o que permite que funcionem.",
+   "fonte": "Fontes: Cornell PSA; UNH Extension; Univ. de Minnesota"
+  }
+ ],
+ "cta": {
+  "kicker": "Segurança de alimentos",
+  "titulo": "Boas festas.<br><em>Linha limpa em 2027.</em>"
+ }
+}

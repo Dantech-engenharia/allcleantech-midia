@@ -1,0 +1,45 @@
+{
+ "tipo": "carrossel",
+ "pasta": "posts/2026-12-14-megometro-isolamento",
+ "slides": [
+  {
+   "kicker": "Causa raiz",
+   "titulo": "O megôhmetro avisa <em>antes do motor queimar.</em>",
+   "texto": "Umidade derruba a resistência de isolamento. Medir e acompanhar é manutenção preditiva."
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Umidade <em>abre caminho</em>",
+   "texto": "Umidade e sujeira na isolação criam caminho para corrente de fuga e derrubam a resistência de isolamento.",
+   "fonte": "Fontes: Megger; Tractian; Baldor/ABB; ReliabilityWeb"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Vale <em>a tendência</em>",
+   "texto": "Uma leitura isolada diz pouco. Registrar e acompanhar a tendência é o que mostra a falha chegando.",
+   "fonte": "Fontes: Megger; Tractian; Fluke"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Corrija <em>a temperatura</em>",
+   "texto": "A resistência cai mais ou menos pela metade a cada 10 °C a mais. Compare medições na mesma temperatura de referência.",
+   "fonte": "Fontes: Megger; Fluke; Tractian"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Índice de <em>polarização</em>",
+   "texto": "Leitura de 10 minutos dividida pela de 1 minuto. Entre 1 e 2 é questionável; o esperado é 2 ou mais.",
+   "fonte": "Fontes: Megger; Fluke; ReliabilityWeb; Tractian"
+  },
+  {
+   "kicker": "Causa raiz",
+   "titulo": "Parado? <em>Mede antes de ligar</em>",
+   "texto": "Motor parado ou estocado deve passar pelo megôhmetro antes de voltar a operar. Leitura baixa: secar o enrolamento antes.",
+   "fonte": "Fontes: Baldor/ABB; Nidec/US Motors; EC&M"
+  }
+ ],
+ "cta": {
+  "kicker": "Causa raiz",
+  "titulo": "Menos água na limpeza,<br><em>mais vida para o motor.</em>"
+ }
+}
