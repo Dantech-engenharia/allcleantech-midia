@@ -1,0 +1,114 @@
+{
+ "tipo": "reel",
+ "pasta": "posts/2026-12-retrospectiva-reel",
+ "cenas": [
+  {
+   "arquivo": "posts/2026-12-03-reel-equipamentos/reel.mp4",
+   "inicio": 3.6,
+   "duracao": 2.4,
+   "recorte": [
+    0.16,
+    0.32,
+    0.68,
+    0.68
+   ],
+   "kicker": "Retrospectiva 2026",
+   "titulo": "Um ano de <em>limpeza a vapor.</em>"
+  },
+  {
+   "arquivo": "posts/2026-10-28-esteiras-automaticas/reel-esteiras.mp4",
+   "inicio": 7.0,
+   "duracao": 2.4,
+   "recorte": [
+    0.16,
+    0.32,
+    0.68,
+    0.68
+   ],
+   "kicker": "Novidade",
+   "titulo": "Limpeza automática <em>de esteiras</em>"
+  },
+  {
+   "arquivo": "posts/2026-11-18-esteira-modular-vapor/reel.mp4",
+   "inicio": 6.0,
+   "duracao": 1.8,
+   "recorte": [
+    0.16,
+    0.32,
+    0.68,
+    0.68
+   ],
+   "kicker": "Esteiras",
+   "titulo": "Vapor <em>módulo a módulo</em>"
+  },
+  {
+   "arquivo": "posts/2026-11-20-vapor-extrator-chocolate/reel.mp4",
+   "inicio": 4.2,
+   "duracao": 2.4,
+   "recorte": [
+    0.16,
+    0.32,
+    0.68,
+    0.68
+   ],
+   "kicker": "Vapor + extrator",
+   "titulo": "Solta e <em>recolhe</em>"
+  },
+  {
+   "arquivo": "posts/2026-11-17-antes-depois-swab/reel.mp4",
+   "inicio": 1.0,
+   "duracao": 1.8,
+   "recorte": [
+    0.16,
+    0.32,
+    0.68,
+    0.68
+   ],
+   "kicker": "Antes",
+   "titulo": "Resíduo <em>incrustado</em>"
+  },
+  {
+   "arquivo": "posts/2026-11-17-antes-depois-swab/reel.mp4",
+   "inicio": 5.0,
+   "duracao": 1.9,
+   "recorte": [
+    0.16,
+    0.32,
+    0.68,
+    0.68
+   ],
+   "kicker": "Depois",
+   "titulo": "Superfície <em>limpa</em>"
+  },
+  {
+   "arquivo": "posts/2026-12-02-reel-bases-motores/reel.mp4",
+   "inicio": 4.5,
+   "duracao": 2.2,
+   "recorte": [
+    0.16,
+    0.32,
+    0.68,
+    0.68
+   ],
+   "kicker": "Pontos críticos",
+   "titulo": "Vapor <em>nos cantos</em>"
+  },
+  {
+   "arquivo": "posts/2026-11-21-escadas-plataformas/reel.mp4",
+   "inicio": 1.0,
+   "duracao": 2.2,
+   "recorte": [
+    0.16,
+    0.32,
+    0.68,
+    0.68
+   ],
+   "kicker": "Áreas de apoio",
+   "titulo": "Vapor <em>nos degraus</em>"
+  }
+ ],
+ "cta": {
+  "kicker": "Retrospectiva 2026",
+  "titulo": "Obrigado pelo ano.<br><em>Vem mais em 2027.</em>"
+ }
+}
