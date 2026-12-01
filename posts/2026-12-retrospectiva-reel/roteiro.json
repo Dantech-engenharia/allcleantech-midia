@@ -4,8 +4,8 @@
  "cenas": [
   {
    "arquivo": "posts/2026-12-03-reel-equipamentos/reel.mp4",
-   "inicio": 3.6,
-   "duracao": 2.4,
+   "inicio": 2.8,
+   "duracao": 2.3,
    "recorte": [
     0.16,
     0.32,
@@ -17,8 +17,8 @@
   },
   {
    "arquivo": "posts/2026-10-28-esteiras-automaticas/reel-esteiras.mp4",
-   "inicio": 7.0,
-   "duracao": 2.4,
+   "inicio": 6.2,
+   "duracao": 3.4,
    "recorte": [
     0.16,
     0.32,
@@ -31,7 +31,7 @@
   {
    "arquivo": "posts/2026-11-18-esteira-modular-vapor/reel.mp4",
    "inicio": 6.0,
-   "duracao": 1.8,
+   "duracao": 2.6,
    "recorte": [
     0.16,
     0.32,
@@ -43,8 +43,8 @@
   },
   {
    "arquivo": "posts/2026-11-20-vapor-extrator-chocolate/reel.mp4",
-   "inicio": 4.2,
-   "duracao": 2.4,
+   "inicio": 3.8,
+   "duracao": 3.4,
    "recorte": [
     0.16,
     0.32,
@@ -56,8 +56,8 @@
   },
   {
    "arquivo": "posts/2026-11-17-antes-depois-swab/reel.mp4",
-   "inicio": 1.0,
-   "duracao": 1.8,
+   "inicio": 0.6,
+   "duracao": 2.8,
    "recorte": [
     0.16,
     0.32,
@@ -69,8 +69,8 @@
   },
   {
    "arquivo": "posts/2026-11-17-antes-depois-swab/reel.mp4",
-   "inicio": 5.0,
-   "duracao": 1.9,
+   "inicio": 4.6,
+   "duracao": 2.8,
    "recorte": [
     0.16,
     0.32,
@@ -82,8 +82,8 @@
   },
   {
    "arquivo": "posts/2026-12-02-reel-bases-motores/reel.mp4",
-   "inicio": 4.5,
-   "duracao": 2.2,
+   "inicio": 4.2,
+   "duracao": 3.2,
    "recorte": [
     0.16,
     0.32,
@@ -95,8 +95,8 @@
   },
   {
    "arquivo": "posts/2026-11-21-escadas-plataformas/reel.mp4",
-   "inicio": 1.0,
-   "duracao": 2.2,
+   "inicio": 0.6,
+   "duracao": 3.4,
    "recorte": [
     0.16,
     0.32,
